@@ -1,6 +1,6 @@
 # Build Learning 2026
 
-Create a blank starter website called Build Learning using React and Tailwind. Just a single page that says ‘Coming soon’.”
+The website for Build Learning (https://buildlearning.co): Home, Programs, Immersion, Competitions, Schools & Partners and About, with a content editor at /admin.
 
 This project was built with [Lovable](https://lovable.dev).
 
